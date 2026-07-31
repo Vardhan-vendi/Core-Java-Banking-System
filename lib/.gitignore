@@ -1,0 +1,8 @@
+bin/
+*.class
+accounts.dat
+.settings/
+.project
+.classpath
+.vscode/
+
